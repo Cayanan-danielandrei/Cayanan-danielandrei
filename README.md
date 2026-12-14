@@ -4,11 +4,11 @@
      Replace everything inside [ ] with your own info.
      ============================================================ -->
 
-# Hi, I'm [Daniel Andrei S. Cayanan] 👋
+# Hi, I'm Daniel Andrei S. Cayanan 👋
 
 <!-- One-liner about who you are. Keep it short and genuine. -->
-I'm a [1st]-year CS student at [AUF], passionate about
-[Programming].
+I'm a 1st-year CS student at AUF, passionate about
+Programming.
 
 ---
 
@@ -17,10 +17,10 @@ I'm a [1st]-year CS student at [AUF], passionate about
      You can also mention hobbies — it makes your profile feel human. -->
 ## About me
 
-- 🎓 Studying [BSIT] at [AUF]
-- 💻 Currently learning [JAVA]
-- 🌱 Building my first [Calculator]
-- ⚡ Fun fact: [I got to the gym]
+- 🎓 Studying BSIT at AUF
+- 💻 Currently learning JAVA
+- 🌱 Building my first DataBase
+- ⚡ Fun fact: I got to the gym
 
 ---
 
