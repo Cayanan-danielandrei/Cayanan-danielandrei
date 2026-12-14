@@ -20,7 +20,7 @@ Programming.
 - 🎓 Studying BSIT at AUF
 - 💻 Currently learning JAVA
 - 🌱 Building my first DataBase
-- ⚡ Fun fact: I got to the gym
+- ⚡ Fun fact: I got to the gym, I own a cat
 
 ---
 
@@ -55,7 +55,7 @@ Programming.
      Only include links you actually want people to use. -->
 ## Let's connect
 
-- 📧 [your.email@example.com](mailto:your.email@example.com)
+- 📧 [danielandreicayanan28@gmai.com](mailto:your.email@example.com)
 - 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
 
 <!-- ============================================================
