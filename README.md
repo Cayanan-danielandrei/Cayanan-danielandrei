@@ -7,7 +7,7 @@
 # Hi, I'm Daniel Andrei S. Cayanan 👋
 
 <!-- One-liner about who you are. Keep it short and genuine. -->
-I'm a 1st-year CS student at AUF, passionate about
+I'm a 1st-year BSIT student at AUF, passionate about
 Programming.
 
 ---
