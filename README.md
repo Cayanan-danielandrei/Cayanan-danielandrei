@@ -55,7 +55,7 @@ Programming.
      Only include links you actually want people to use. -->
 ## Let's connect
 
-- 📧 [danielandreicayanan28@gmai.com](mailto:your.email@example.com)
+- 📧 [danielandreicayanan28@gmail.com](mailto:danielandreicayanan28@gmail.com)
 - 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
 
 <!-- ============================================================
